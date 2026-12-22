@@ -1,0 +1,15 @@
+## Interface: 120107, 16001
+## Title: Octant
+## Notes: Toggle 8 quick access action buttons at the mouse cursor.
+## Author: Advize
+## Version: 1.0.0
+
+## Category: Action Bars
+## IconTexture: 4555631
+
+## OptionalDeps: Masque
+## SavedVariablesPerCharacter: Octant
+
+OctantButtons.lua
+OctantFrame.lua
+Octant.lua

@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="CLICK OctantHeader:LeftButton" category="ADDONS">
+		-- Satisfy Parser
+	</Binding>
+</Bindings>
