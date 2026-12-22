@@ -10,7 +10,7 @@ _G["BINDING_NAME_CLICK OctantHeader:LeftButton"] = ADDON_LABEL .. " - Show Butto
 function OctantTable.InitializeSavedVariables()
 	if Octant == nil then Octant = {} end
 	if Octant["Scale"] == nil then Octant["Scale"] = 1 end
-	if Octant["Padding"] == nil then Octant["Padding"] = 6 end
+	if Octant["Padding"] == nil then Octant["Padding"] = 10 end
 	if Octant["ToggleMode"] == nil then Octant["ToggleMode"] = true end
 	if Octant["AutoHide"] == nil then Octant["AutoHide"] = true end
 	if Octant["Guide"] == nil then Octant["Guide"] = false end
@@ -107,7 +107,7 @@ function OctantTable.RegisterSettings()
 	-- 4. Button Padding Slider
 	do
 		local setting = Settings.RegisterAddOnSetting(
-			category, "OCTANT_PADDING", "Padding", Octant, "number", "Button Padding", 6
+			category, "OCTANT_PADDING", "Padding", Octant, "number", "Button Padding", 10
 		)
 		setting:SetValueChangedCallback(function(_, value)
 			Octant["Padding"] = floor(value)
